@@ -36,7 +36,7 @@ spec:
     app: playground
   ports:
     - name: http
-      port: 4444
+      port: 8888
       targetPort: http
       protocol: TCP
 
