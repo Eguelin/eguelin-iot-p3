@@ -31,7 +31,7 @@ kind: Service
 metadata:
   name: playground
 spec:
-  type: ClusterIP
+  type: LoadBalancer
   selector:
     app: playground
   ports:
